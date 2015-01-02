@@ -1,1 +1,2 @@
-Welcome to the ini wiki!
+- [English](Documentation)
+- [简体中文](使用文档)
